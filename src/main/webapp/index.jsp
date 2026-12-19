@@ -33,16 +33,14 @@
                         <a class="nav-link active" aria-current="page" href="${pageContext.request.contextPath}/">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link placeholder-action" href="#student-login"
-                           data-feature="Student Login">Student Login</a>
+                        <a class="nav-link" href="${pageContext.request.contextPath}/student/login">Student Login</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link placeholder-action" href="#student-register"
-                           data-feature="Student Registration">Student Registration</a>
+                        <a class="nav-link" href="${pageContext.request.contextPath}/student/register">Student Registration</a>
                     </li>
                     <li class="nav-item">
-                        <a class="btn btn-outline-light btn-sm ms-lg-2 px-3 placeholder-action" href="#admin-login"
-                           data-feature="Admin Login">Admin Login</a>
+                        <a class="btn btn-outline-light btn-sm ms-lg-2 px-3"
+                           href="${pageContext.request.contextPath}/admin/login">Admin Login</a>
                     </li>
                 </ul>
             </div>
@@ -67,16 +65,16 @@
                             managing question banks, and generating instant evaluation results.
                         </p>
                         <div class="d-flex flex-wrap gap-3">
-                            <a href="#student-login" class="btn btn-light btn-lg fw-semibold px-4 placeholder-action"
-                               data-feature="Student Login">
+                            <a href="${pageContext.request.contextPath}/student/login"
+                               class="btn btn-light btn-lg fw-semibold px-4">
                                 Student Login
                             </a>
-                            <a href="#student-register" class="btn btn-outline-light btn-lg px-4 placeholder-action"
-                               data-feature="Student Registration">
+                            <a href="${pageContext.request.contextPath}/student/register"
+                               class="btn btn-outline-light btn-lg px-4">
                                 Register as Student
                             </a>
-                            <a href="#admin-login" class="btn btn-warning btn-lg fw-semibold px-4 placeholder-action"
-                               data-feature="Admin Login">
+                            <a href="${pageContext.request.contextPath}/admin/login"
+                               class="btn btn-warning btn-lg fw-semibold px-4">
                                 Admin Login
                             </a>
                         </div>
@@ -86,27 +84,24 @@
                             <div class="card-body p-4">
                                 <h2 class="h5 fw-bold text-primary mb-3">Platform Portals</h2>
                                 <div class="list-group list-group-flush">
-                                    <a href="#student-login"
-                                       class="list-group-item list-group-item-action py-3 d-flex justify-content-between align-items-center placeholder-action"
-                                       data-feature="Student Login">
+                                    <a href="${pageContext.request.contextPath}/student/login"
+                                       class="list-group-item list-group-item-action py-3 d-flex justify-content-between align-items-center">
                                         <div>
                                             <div class="fw-semibold">Student Login</div>
                                             <small class="text-muted">Access scheduled exams and view results</small>
                                         </div>
                                         <span class="badge bg-primary-subtle text-primary rounded-pill">Portal</span>
                                     </a>
-                                    <a href="#student-register"
-                                       class="list-group-item list-group-item-action py-3 d-flex justify-content-between align-items-center placeholder-action"
-                                       data-feature="Student Registration">
+                                    <a href="${pageContext.request.contextPath}/student/register"
+                                       class="list-group-item list-group-item-action py-3 d-flex justify-content-between align-items-center">
                                         <div>
                                             <div class="fw-semibold">Student Registration</div>
                                             <small class="text-muted">Create a new student examination account</small>
                                         </div>
                                         <span class="badge bg-success-subtle text-success rounded-pill">Sign Up</span>
                                     </a>
-                                    <a href="#admin-login"
-                                       class="list-group-item list-group-item-action py-3 d-flex justify-content-between align-items-center placeholder-action"
-                                       data-feature="Admin Login">
+                                    <a href="${pageContext.request.contextPath}/admin/login"
+                                       class="list-group-item list-group-item-action py-3 d-flex justify-content-between align-items-center">
                                         <div>
                                             <div class="fw-semibold">Admin Login</div>
                                             <small class="text-muted">Manage exams, questions, and student records</small>
@@ -164,26 +159,6 @@
         </section>
     </main>
 
-    <!-- Placeholder Notice Modal -->
-    <div class="modal fade" id="placeholderModal" tabindex="-1" aria-labelledby="placeholderModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content rounded-4 border-0 shadow">
-                <div class="modal-header border-bottom-0">
-                    <h5 class="modal-title fw-bold" id="placeholderModalLabel">Module Coming Soon</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body pt-0">
-                    <p class="mb-0 text-muted" id="placeholderModalMessage">
-                        This feature is a placeholder for Milestone 1 and will be implemented in an upcoming milestone.
-                    </p>
-                </div>
-                <div class="modal-footer border-top-0">
-                    <button type="button" class="btn btn-primary px-4" data-bs-dismiss="modal">Close</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <!-- Footer -->
     <footer class="bg-white border-top py-3 mt-auto">
         <div class="container text-center text-muted small">
@@ -196,6 +171,6 @@
             integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
             crossorigin="anonymous"></script>
     <!-- Custom JS -->
-    <script src="${pageContext.request.contextPath}/assets/js/app.js"></script>
+    <script src="${pageContext.request.contextPath}/assets/js/app.js?v=2"></script>
 </body>
 </html>
