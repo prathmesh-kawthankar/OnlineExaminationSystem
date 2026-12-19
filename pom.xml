@@ -19,6 +19,8 @@
         <jakarta.jsp.version>3.1.1</jakarta.jsp.version>
         <mysql.connector.version>8.4.0</mysql.connector.version>
         <jbcrypt.version>0.4</jbcrypt.version>
+        <junit.jupiter.version>6.1.3</junit.jupiter.version>
+        <mockito.version>5.24.0</mockito.version>
         <maven.compiler.plugin.version>3.14.0</maven.compiler.plugin.version>
         <maven.war.plugin.version>3.4.0</maven.war.plugin.version>
     </properties>
@@ -52,6 +54,21 @@
             <groupId>org.mindrot</groupId>
             <artifactId>jbcrypt</artifactId>
             <version>${jbcrypt.version}</version>
+        </dependency>
+
+        <!-- Unit Testing (JUnit Jupiter & Mockito) -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>${junit.jupiter.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.mockito</groupId>
+            <artifactId>mockito-core</artifactId>
+            <version>${mockito.version}</version>
+            <scope>test</scope>
         </dependency>
     </dependencies>
 
