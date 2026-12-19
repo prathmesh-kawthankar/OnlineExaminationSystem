@@ -48,12 +48,16 @@ desktop.ini
 .env.*
 *.env
 *.local
+*.local.properties
 config.local.*
+config/db.properties
 db.properties
+oes-db.properties
 database.properties
 application-local.properties
 src/main/resources/db.properties
 src/main/resources/database.properties
+.oes/
 *credentials*
 *.secret
 *.key

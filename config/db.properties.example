@@ -1,0 +1,9 @@
+# Example external database configuration file (DO NOT commit real credentials).
+# Copy this file OUTSIDE the Git repository, for example:
+#   Windows: %USERPROFILE%\.oes\db.properties
+#   Linux/macOS: ~/.oes/db.properties
+# Or point the OES_DB_CONFIG environment variable to your external properties file.
+
+db.url=jdbc:mysql://localhost:3306/online_examination_system?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=YOUR_MYSQL_USERNAME
+db.password=YOUR_MYSQL_PASSWORD
